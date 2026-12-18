@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>netstandard2.0;net8.0</TargetFrameworks>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+
+    <PackageId>TextDates</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>Abdul Moueed Alvi</Authors>
+    <Company>Abdul Moueed Alvi</Company>
+    <Copyright>Copyright (c) 2026 Abdul Moueed Alvi</Copyright>
+    <Description>Find natural-language dates in text, with their positions: "tomorrow at 5pm", "next Friday", "March 5-7", "in 2 hours". Small, fast, no dependencies.</Description>
+    <PackageTags>date;datetime;parser;natural-language;nlp;extract;chrono;time;dates</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageProjectUrl>https://github.com/Abdulmoueed6Alvi/TextDates.NET</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Abdulmoueed6Alvi/TextDates.NET</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReleaseNotes>First release.</PackageReleaseNotes>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>
